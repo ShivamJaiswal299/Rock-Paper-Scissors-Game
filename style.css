@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    /* box-sizing: border-box; */
+}
+.fullpage{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+}
+.top{
+    height: 10vh;
+    width: 100vw;
+    background-color: white;
+    position: absolute;
+    text-align: center;
+    color: black;
+    font-size: 7.5vmin;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: 0.25s ease-out;
+    
+}
+.top:hover{
+    height: 12vh;
+    background-color: white;
+    font-size: 9vmin;
+}
+.left{
+    height: 100vh;
+    width: 50vw;
+    background-color: #8661C1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.right{
+    height: 100vh;
+    width: 50vw;
+    background-color: #3c364a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.rock{
+    height: 20vmin;
+    width: 20vmin;
+    border-radius: 50%;
+    background-image: url(rock.png);
+    background-size: cover;
+    background-position: center;
+    margin: 4.5vmin 0vmin 4.5vmin 0vmin;
+    transform: translateY(7vh);
+    
+}
+.paper{
+    height: 20vmin;
+    width: 20vmin;
+    border-radius: 50%;
+    background-image: url(paper.png);
+    background-size: cover;
+    background-position: center;
+    margin: 4.5vmin 0vmin 4.5vmin 0vmin;
+    transform: translateY(7vh);
+}
+.scissor{
+    height: 20vmin;
+    width: 20vmin;
+    border-radius: 50%;
+    background-image: url(scissors.png);
+    background-size: cover;
+    background-position: center;
+    margin: 4.5vmin 0vmin 4.5vmin 0vmin;
+    transform: translateY(7vh);
+}
+.image{
+    transition: 0.2s;
+    border: 0.25vmin solid white;
+    box-shadow: 0 0 5vmin rgb(0, 0, 0,0.5);
+}
+.image:hover{
+    height: 22vmin;
+    width: 22vmin;
+    border: 0.75vmin solid white;
+    box-shadow: 0 0 5vmin rgb(0, 0, 0,0.75);
+}
+.image:active{
+    height: 19vmin;
+    width: 19vmin;
+    border: 1vmin solid white;
+}
+.computer{
+    height: 100vh;
+    width: 10vh;
+    position: fixed;
+    top: 0vmin;
+    left: 0vmin;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 6vmin;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    color: white;
+    transition: 0.35s;
+    text-shadow: 0 0 5vmin rgb(0, 0, 0,0.75);
+    margin-left: 4vmin;
+}
+.you{
+    height: 100vh;
+    width: 10vh;
+    position: fixed;
+    top: 0vmin;
+    right: 0vmin;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 8vmin;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    color: white;
+    transition: 0.35s;
+    text-shadow: 0 0 5vmin rgb(0, 0, 0,0.75);
+    margin-right: 4vmin;
+}
+.computer:hover{
+    font-size: 7vmin;
+    text-shadow: 0 0 4vmin rgb(0, 0, 0,0.85);
+}
+.you:hover{
+    font-size: 9vmin;
+    text-shadow: 0 0 4vmin rgb(0, 0, 0,0.85);
+}
+.computerscore{
+    font-size: 12vmin;
+    color: white;
+    position: fixed;
+    top: 15vh;
+    left: 42vw;
+    height: 14vmin;
+    width: 14vmin;
+    background-color: rgb(0, 0, 0,0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20%;
+
+}
+.yourscore{
+    font-size: 12vmin;
+    color: white;
+    position: fixed;
+    top: 15vh;
+    right: 42vw;
+    height: 14vmin;
+    width: 14vmin;
+    background-color: rgb(0, 0, 0,0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20%;
+}
+.result{
+    font-size: 12vmin;
+    color: white;
+    position: fixed;
+    top: 40vh;
+    right: 36vw;
+    /* background-color: greenyellow; */
+    height: 34vmin;
+    width: 54vmin;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-wrap: wrap;
+    text-shadow: 0 0 5vmin rgb(0, 0, 0,0.75);
+    transition: 0.5s ease-out;
+}
+.result:hover{
+    font-size: 13.5vmin;
+}
+.reset{
+    height: 5vmin;
+    width: 12vmin;
+    background-color: white;
+    color: black;
+    position: fixed;
+    top: 92.5vh;
+    left: 46.75vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2.5vmin;
+    font-size: 3vmin;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-shadow: 0 0 2.5vmin rgb(0, 0, 0,0.75);
+    transition: 0.15s ease-out;
+    transition: background-color 0s;
+    transition: color 0s;
+}
+.reset:hover{
+    height: 5.5vmin;
+    width: 12.5vmin;
+    left: 46.65vw;
+    font-size: 3.25vmin;
+    box-shadow: 0 0 2.5vmin rgb(0, 0, 0,0.95);
+}
+.reset:active{
+    background-color: black;
+    color: white;
+
+}
